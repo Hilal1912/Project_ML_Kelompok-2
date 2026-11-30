@@ -1,0 +1,26 @@
+{
+  "varian": 2,
+  "nama": "Perlakuan Data",
+  "anggota": "(Dona, 1234)",
+  "fitur_numerik": [
+    "Place_Id",
+    "Rating",
+    "Time_Minutes",
+    "Lat",
+    "Long",
+    "Unnamed: 11",
+    "Unnamed: 12"
+  ],
+  "fitur_kategorik": [],
+  "baris_latih": 301,
+  "mae": 24783.220103692358,
+  "rmse": 35474.52682216675,
+  "r2": -0.20391172367445742,
+  "r2_latih": 0.04892180024664372,
+  "cv_rata": -0.0552091994491994,
+  "cv_simpangan": 0.13042108808903108,
+  "sidik_jari_uji": "d2a404d747423e10",
+  "baris_dibuang": 48,
+  "persen_dibuang": 13.75,
+  "catatan": "Pencilan IQR dibuang dari data latih (48 baris, 13.8%), lalu fitur numerik diskalakan."
+}
