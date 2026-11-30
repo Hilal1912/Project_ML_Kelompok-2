@@ -1,0 +1,24 @@
+{
+  "varian": 1,
+  "nama": "Dasar",
+  "anggota": "(Rizki Aidil Fazri, 2488010021)",
+  "fitur_numerik": [
+    "Place_Id",
+    "Rating",
+    "Time_Minutes",
+    "Lat",
+    "Long",
+    "Unnamed: 11",
+    "Unnamed: 12"
+  ],
+  "fitur_kategorik": [],
+  "baris_latih": 349,
+  "mae": 24374.911562257985,
+  "rmse": 34861.829589637266,
+  "r2": -0.16268420408032136,
+  "r2_latih": 0.10181452691336057,
+  "cv_rata": 0.09871310958254534,
+  "cv_simpangan": 0.08054133255041879,
+  "sidik_jari_uji": "d2a404d747423e10",
+  "catatan": "Seluruh fitur numerik apa adanya, imputasi median, tanpa penskalaan dan tanpa kolom kategorik."
+}
