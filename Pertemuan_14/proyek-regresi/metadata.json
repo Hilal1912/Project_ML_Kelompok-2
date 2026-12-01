@@ -1,0 +1,38 @@
+{
+  "judul_aplikasi": "Prediksi Harga Tiket Masuk Destinasi Wisata Indonesia",
+  "target": "Price",
+  "label_target": "Harga tiket masuk",
+  "satuan_target": "Rupiah (IDR)",
+  "kolom_numerik": [
+    "Rating",
+    "Time_Minutes"
+  ],
+  "kolom_kategorik": [],
+  "kategori_opsi": {},
+  "rentang_numerik": {
+    "Rating": {
+      "min": 3.4,
+      "max": 5.0,
+      "median": 4.5,
+      "bulat": false
+    },
+    "Time_Minutes": {
+      "min": 10.0,
+      "max": 360.0,
+      "median": 90.0,
+      "bulat": false
+    }
+  },
+  "label_kolom": {
+    "Rating": "Rating destinasi (skala 1-5)",
+    "Time_Minutes": "Lama kunjungan (menit)"
+  },
+  "metrik_uji": {
+    "mae": 22841.277047812848,
+    "rmse": 33860.5381651493,
+    "r2": -0.09685478359403588
+  },
+  "sumber_dataset": "https://www.kaggle.com/datasets/aprabowo/indonesia-tourism-destination",
+  "versi_sklearn": "1.9.1",
+  "tanggal_latih": "2026-12-01"
+}

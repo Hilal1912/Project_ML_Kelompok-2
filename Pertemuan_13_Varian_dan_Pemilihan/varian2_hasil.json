@@ -1,0 +1,21 @@
+{
+  "varian": 2,
+  "nama": "Perlakuan Data",
+  "anggota": "(Ibrahim Hilal, 2488010030)",
+  "fitur_numerik": [
+    "Rating",
+    "Time_Minutes"
+  ],
+  "fitur_kategorik": [],
+  "baris_latih": 302,
+  "mae": 23342.270945938002,
+  "rmse": 34789.018940306065,
+  "r2": -0.15783262922238617,
+  "r2_latih": 0.02736377950597202,
+  "cv_rata": 0.014829187959963375,
+  "cv_simpangan": 0.037701612846808716,
+  "sidik_jari_uji": "fc464cf477c2b6af",
+  "baris_dibuang": 47,
+  "persen_dibuang": 13.47,
+  "catatan": "Pencilan IQR dibuang dari data latih (47 baris, 13.5%), lalu fitur numerik diskalakan."
+}

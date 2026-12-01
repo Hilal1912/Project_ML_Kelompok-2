@@ -1,0 +1,25 @@
+{
+  "varian": 3,
+  "nama": "Pemilihan Fitur",
+  "anggota": "Luthfi Baihaqi, 2488010036",
+  "fitur_numerik": [
+    "Time_Minutes"
+  ],
+  "fitur_kategorik": [
+    "Category",
+    "City"
+  ],
+  "baris_latih": 349,
+  "mae": 25100.60198771271,
+  "rmse": 34759.54548924034,
+  "r2": -0.15587161573039965,
+  "r2_latih": 0.11239323644946386,
+  "cv_rata": 0.07291256676565475,
+  "cv_simpangan": 0.07464554979393975,
+  "sidik_jari_uji": "fc464cf477c2b6af",
+  "ambang_korelasi": 0.1,
+  "numerik_dibuang": [
+    "Rating"
+  ],
+  "catatan": "Fitur numerik disaring pada ambang korelasi 0.1, kolom kategorik ditambahkan lewat one-hot."
+}
